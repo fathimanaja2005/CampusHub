@@ -1,5 +1,7 @@
 # CampusHub
 
+**🔗 Live:** https://campus-hub-sigma-sandy.vercel.app/ (use the demo account button to try it)
+
 A mobile-first academic productivity dashboard for college students: subjects, tasks, timetable, calendar, exams, progress and announcements in one place.
 
 Built with **React 18 + TypeScript + Vite**, deployable to **Vercel** with zero configuration.
